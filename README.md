@@ -23,4 +23,4 @@ Deploying Meta's `30B` multimodal **Muse Glimmer 1.5** (`INT4`, `14.2 GB`) on a 
 
 ## For Agents
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)** for exact hardware prerequisites, install commands, `llama.cpp` CUDA build steps, evaluation commands, and file layout.
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)** for exact hardware prerequisites, install commands, `llama.cpp` CUDA build steps, evaluation commands, and file layout.
